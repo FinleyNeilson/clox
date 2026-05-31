@@ -53,3 +53,14 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# CMake build directories
+build/
+CMakeFiles/
+CMakeCache.txt
+CMakePresets.json
+
+# Language Server Caches (Neovim/Clangd)
+.cache/
+.clangd/
+compile_commands.json
