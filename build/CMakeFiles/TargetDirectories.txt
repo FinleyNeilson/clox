@@ -1,0 +1,3 @@
+/home/finley/projects/clox/build/CMakeFiles/clox.dir
+/home/finley/projects/clox/build/CMakeFiles/edit_cache.dir
+/home/finley/projects/clox/build/CMakeFiles/rebuild_cache.dir
